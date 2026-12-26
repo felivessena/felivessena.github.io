@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Feli Vessena</title>
+<meta name="claude:search" content="Página personal de links de Feli Vessena, al estilo Linktree. Reúne su canal de YouTube, la web del Grupo Surry Hills y sus últimos episodios sobre café y emprender. Portada naranja con su retrato, sobre fondo azul marino.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Founder, amante del café y curioso por naturaleza">
+<link rel="canonical" href="https://feli.surryhillscoffee.com/">
+<meta property="og:title" content="Feli Vessena">
+<meta property="og:description" content="Founder, amante del café y curioso por naturaleza">
+<meta property="og:url" content="https://feli.surryhillscoffee.com/">
+<meta property="og:image" content="https://feli.surryhillscoffee.com/img/portada.jpg">
+<link rel="icon" href="img/foto.jpg">
+<link rel="apple-touch-icon" href="img/foto.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap">
+<style>
+  /* Colores: cámbialos aquí y cambia toda la página */
+  :root {
+    color-scheme: dark;
+    --fondo: #1b2b57;
+    --tarjeta: #263a70;
+    --texto: #ffffff;
+    --suave: #ccd6f2;
+    --acento: #ff8a57;
+  }
+  * { box-sizing: border-box; min-width: 0; margin: 0; }
+  body { background: var(--fondo); color: var(--texto); font: 500 16px/1.5 Montserrat, system-ui, sans-serif; }
+  h1 { line-height: 0; background: #ee7350; }
+  h1 img { width: 100%; height: min(60vw, 440px); object-fit: cover; object-position: 50% 100%; }
+  main { max-width: 560px; margin: 0 auto; padding: 24px 20px 40px; }
+  .bio { text-align: center; font-size: 17px; text-wrap: balance; }
+  h2 { margin: 36px 0 14px; font-size: 20px; font-weight: 800; }
+  nav { display: grid; gap: 12px; margin-top: 24px; }
+  a { color: inherit; text-decoration: none; border-radius: 14px; transition: transform .15s; }
+  a:hover { transform: translateY(-2px); }
+  a:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
+  nav a { display: grid; place-items: center; min-height: 58px; padding: 12px 20px; background: var(--tarjeta); font-weight: 700; text-align: center; }
+  nav a.principal { background: var(--acento); color: #14204a; font-weight: 800; }
+  .videos { display: grid; gap: 12px; }
+  .videos a { display: grid; grid-template-columns: 132px 1fr; gap: 14px; align-items: center; background: var(--tarjeta); overflow: hidden; padding-right: 14px; font-size: 15px; line-height: 1.35; font-weight: 700; }
+  .videos img { display: block; width: 100%; height: 100%; min-height: 84px; aspect-ratio: 16/9; object-fit: cover; }
+  nav small { display: block; font-size: 13px; font-weight: 500; color: var(--suave); }
+  .videos small { display: block; margin-top: 4px; font-size: 13px; font-weight: 500; color: var(--suave); }
+  @media (prefers-reduced-motion: reduce) { a { transition: none; } a:hover { transform: none; } }
+</style>
+</head>
+<body>
+<h1><img src="img/portada.jpg" alt="Feli Vessena"></h1>
+<main>
+  <p class="bio">Founder, amante del café y curioso por naturaleza</p>
+
+  <!-- TUS LINKS: copia una línea <a> para agregar otro botón -->
+  <nav aria-label="Mis links">
+    <a class="principal" href="https://www.youtube.com/@felivessena?sub_confirmation=1">Suscríbete en YouTube</a>
+    <a href="https://www.youtube.com/watch?v=M6cg_mc7qsw">Empieza por el episodio 1</a>
+    <a href="https://www.surryhillscoffee.com"><span>Grupo Surry Hills<small>Cofundador y Director</small></span></a>
+  </nav>
+
+  <h2>Últimos episodios</h2>
+  <div class="videos">
+    <a href="https://www.youtube.com/watch?v=hoRcPrL2eto"><img src="img/e10.jpg" alt=""><span>Adiós Miami. ¡Hola Mallorca!<small>Episodio 10</small></span></a>
+    <a href="https://www.youtube.com/watch?v=6mjVBLSC_5E"><img src="img/e09.jpg" alt=""><span>De homeless a super estrella del café<small>Episodio 9, con Claudio Martinez</small></span></a>
+    <a href="https://www.youtube.com/watch?v=HQEgptexjgU"><img src="img/e08.jpg" alt=""><span>¿Existe la sobredosis de cafeína?<small>Episodio 8</small></span></a>
+  </div>
+</main>
+</body>
+</html>
